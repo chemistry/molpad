@@ -1,5 +1,5 @@
 import { ChemElements } from '@chemistry/elements';
-import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { type default as React, useCallback, useEffect, useRef, useState } from 'react';
 import {
   mouseDownAction,
   mouseLeaveAction,

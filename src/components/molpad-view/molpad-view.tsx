@@ -1,4 +1,3 @@
-import React from 'react';
 import './molpad-view.css';
 
 import { LeftToolBar, MolPadContent, PeriodicTable, RightToolBar, TopToolBar } from '../index.js';

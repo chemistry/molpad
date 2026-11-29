@@ -1,4 +1,3 @@
-import React from 'react';
 import { ToolMode } from '../../../declarations/index.js';
 import { ToolBarOrientation } from '../../../widgets/index.js';
 import { GenericToolBar } from '../generic-toolbar/index.js';

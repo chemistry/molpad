@@ -1,6 +1,6 @@
 import { ChemElements } from '@chemistry/elements';
 import type { ChemElementInfo } from '@chemistry/elements';
-import React from 'react';
+import type React from 'react';
 import { hidePeriodicTableAction } from '../../actions/index.js';
 import { useMolpadStore } from '../../store/index.js';
 import { Popup } from '../../widgets/index.js';

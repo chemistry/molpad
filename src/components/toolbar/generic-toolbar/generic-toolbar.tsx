@@ -1,4 +1,3 @@
-import React from 'react';
 import { setToolModeAction } from '../../../actions/index.js';
 import type { StoreState } from '../../../declarations/index.js';
 import { useMolpadStore } from '../../../store/index.js';
