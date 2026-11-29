@@ -1,4 +1,4 @@
-import React, { forwardRef, useImperativeHandle } from 'react';
+import { forwardRef, useImperativeHandle } from 'react';
 import { useMolpadStore } from './store/index.js';
 import { MolPadView } from './components/index.js';
 import { loadMoleculeAction } from './actions/index.js';

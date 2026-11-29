@@ -1,4 +1,3 @@
-import * as React from 'react';
 import { type ToolMode } from '../../declarations/index.js';
 import { ToolBarItem, type ToolBarItemConfig } from '../index.js';
 import './toolbar.css';

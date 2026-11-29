@@ -1,5 +1,4 @@
 import { ChemElements } from '@chemistry/elements';
-import React from 'react';
 import { showPeriodicTableAction } from '../../../actions/index.js';
 import { ToolMode } from '../../../declarations/index.js';
 import { useMolpadStore } from '../../../store/index.js';
